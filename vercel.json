@@ -2,7 +2,7 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/work/:slug", "destination": "/project.html" },
-    { "source": "/case/:slug", "destination": "/case.html" }
+    { "source": "/work/:slug", "destination": "/project" },
+    { "source": "/case/:slug", "destination": "/case" }
   ]
 }
