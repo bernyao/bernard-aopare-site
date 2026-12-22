@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Bernard Aopare</title>
+<meta name="description" content="Bernard Aopare — product design, graphic design, film, and photography. A way of seeing.">
+<link rel="icon" href="/images/logos/ba-symbol-black.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400&family=Montserrat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>(function(){var t;try{t=localStorage.getItem('ba-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t})()</script>
+</head>
+<body>
+<nav id="site-nav"></nav>
+<main>
+  <section class="wrap grid" style="--min:360px;--gap:48px 80px;padding-top:clamp(56px,8vw,120px);padding-bottom:clamp(56px,8vw,120px);align-items:start">
+    <div class="stack" style="--gap:24px;min-width:0">
+      <span class="mono">Contact</span>
+      <h1 tabindex="-1" style="font-size:clamp(44px,6vw,88px);font-weight:500;letter-spacing:-.035em;line-height:.96;text-wrap:balance">Let’s work together.</h1>
+      <p style="font-size:19px;line-height:1.55;max-width:460px">Have a project in mind? Tell me what you’re making, what you need, and your timeline.</p>
+      <p class="muted2" style="font-size:17px;line-height:1.55">And tell me what you’ve noticed.</p>
+      <div class="stack rule" style="--gap:8px;padding-top:20px;margin-top:8px"><span class="mono-11">Or email directly</span><a href="mailto:bernardaopare@gmail.com" style="font-size:20px;font-weight:500;overflow-wrap:anywhere">bernardaopare@gmail.com</a></div>
+    </div>
+    <div>
+      <div class="sent" id="sent" hidden role="status">
+        <span class="mark" data-mark style="width:64px"></span>
+        <span style="font-size:32px;font-weight:500;letter-spacing:-.02em;line-height:1.1" id="sent-title">Message sent. Thank you.</span>
+        <span class="inv-muted" style="font-size:17px;line-height:1.5" id="sent-sub">I’ll reply soon.</span>
+        <button class="btn outline" type="button" id="again" style="color:var(--bg);border-color:var(--bg)">Write another message</button>
+      </div>
+      <form class="form" id="form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="contact">
+        <p hidden><label>Leave this empty <input name="bot-field"></label></p>
+        <div class="grid" style="--min:200px;--gap:24px">
+          <label><span>Name</span><input name="name" autocomplete="name"><em class="err" data-for="name"></em></label>
+          <label><span>Email</span><input name="email" type="email" autocomplete="email"><em class="err" data-for="email"></em></label>
+        </div>
+        <div class="stack" style="--gap:8px"><span style="font-size:14px;font-weight:500">What’s it about?</span><div class="topics" role="radiogroup" aria-label="Topic"><label><input type="radio" name="topic" value="Product design" checked><span>Product design</span></label><label><input type="radio" name="topic" value="Graphic design"><span>Graphic design</span></label><label><input type="radio" name="topic" value="Film"><span>Film</span></label><label><input type="radio" name="topic" value="Photography"><span>Photography</span></label><label><input type="radio" name="topic" value="Something else"><span>Something else</span></label></div></div>
+        <label><span>Message</span><textarea name="message" rows="7"></textarea><em class="err" data-for="message"></em></label>
+        <div class="row"><span class="mono" id="chars">0 characters</span><button class="btn big-btn" type="submit">Send message</button></div>
+        <p class="err" id="form-error" hidden>Something went wrong. Please email bernardaopare@gmail.com instead.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="/assets/js/site.js"></script>
+<script src="/assets/js/contact.js"></script>
+</body>
+</html>

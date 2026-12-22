@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Orbit Hop",
+    "kind": "iOS game",
+    "year": "2025",
+    "status": "Released",
+    "summary": "A one-thumb arcade game about slingshotting between planets without losing momentum.",
+    "role": "Concept, game design, art, and Swift development.",
+    "lesson": "A single hold-and-release gesture replaced two buttons, so new players learned the game in one try.",
+    "primaryLabel": "Download on the App Store",
+    "primaryUrl": "https://github.com/bernyao",
+    "stack": "Swift and SpriteKit",
+    "codeUrl": "https://github.com/bernyao",
+    "screens": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "title": "Tile Tide",
+    "kind": "Puzzle game",
+    "year": "2024",
+    "status": "Prototype",
+    "summary": "A calm puzzle game where every move shifts the tide and reshapes the board.",
+    "role": "Puzzle design, interface, and Unity prototype.",
+    "lesson": "Previewing the tide’s next move made the board feel fair instead of random.",
+    "primaryLabel": "View prototype",
+    "primaryUrl": "https://github.com/bernyao",
+    "stack": "Unity and C#",
+    "codeUrl": "https://github.com/bernyao",
+    "screens": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "title": "Lens Hunt",
+    "kind": "Camera game",
+    "year": "2024",
+    "status": "Demo",
+    "summary": "A scavenger hunt for your camera: find shapes and colours hidden in the world around you.",
+    "role": "Concept, interaction design, and on-device vision prototype.",
+    "lesson": "Showing a soft outline as the camera “almost” matched kept players moving instead of guessing.",
+    "primaryLabel": "Watch demo",
+    "primaryUrl": "https://github.com/bernyao",
+    "stack": "Swift and Vision",
+    "codeUrl": "https://github.com/bernyao",
+    "screens": [
+      "",
+      "",
+      ""
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+# Pretty project and case-study URLs (Netlify and Cloudflare Pages both read this file)
+/work/*   /project.html   200
+/case/*   /case.html      200
+/brand/bernard-aopare   /brand/bernard-aopare.html   200
+/brand/hatter-pantry    /brand/hatter-pantry.html    200

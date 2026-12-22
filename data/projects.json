@@ -1,0 +1,816 @@
+[
+  {
+    "slug": "ledger",
+    "title": "Ledger",
+    "discipline": "Product design",
+    "when": "2026",
+    "featured": true,
+    "role": "UX and UI design",
+    "client": "Ledger Finance",
+    "summary": "A banking app that helps people anticipate upcoming payments.",
+    "media": "app screens",
+    "cover": "",
+    "hero": "",
+    "heroStyle": "image",
+    "showcase": "product",
+    "noticed": "People checked their balance several times a day but rarely knew what was about to leave their account.",
+    "facts": [
+      {
+        "label": "Problem",
+        "text": "Customers were surprised by scheduled payments and overdraft fees."
+      },
+      {
+        "label": "Users",
+        "text": "Salaried customers managing bills, subscriptions, and transfers on mobile."
+      },
+      {
+        "label": "Constraints",
+        "text": "Existing core banking data, a fixed release window, and accessibility requirements."
+      }
+    ],
+    "found": "In interviews, most participants could name their balance but not their next three payments.",
+    "changed": "Upcoming payments moved above the balance on the home screen, grouped by day.",
+    "images": {
+      "a": "",
+      "b": "",
+      "c": ""
+    },
+    "decisions": [
+      {
+        "title": "Lead with what’s next",
+        "text": "The home screen shows the next seven days of payments before the balance."
+      },
+      {
+        "title": "Plain-language amounts",
+        "text": "“Left after bills” replaced the projected-balance chart that participants misread."
+      },
+      {
+        "title": "One-tap adjustments",
+        "text": "Moving or pausing a payment happens in place, without leaving the timeline."
+      }
+    ],
+    "made": "A forward-looking payment timeline, designed and tested over three rounds with existing customers.",
+    "outcome": "In the final round of testing, participants found their next payment faster and described the app as calmer.",
+    "reflection": "I’d involve the support team earlier; their call logs held patterns we only found later in research.",
+    "caseStudy": "ledger"
+  },
+  {
+    "slug": "harmattan",
+    "title": "Harmattan",
+    "discipline": "Film",
+    "when": "2025",
+    "featured": true,
+    "role": "Direction and editing",
+    "client": "Self-initiated",
+    "summary": "A short film about the dry-season wind and the routines that bend around it.",
+    "media": "film still",
+    "cover": "",
+    "hero": "",
+    "heroStyle": "film",
+    "showcase": "film",
+    "noticed": "The harmattan changes the light of a whole city for weeks, and everyone adapts without remarking on it.",
+    "facts": [
+      {
+        "label": "Synopsis",
+        "text": "Over one season, a city adjusts to dust, haze, and cold mornings."
+      },
+      {
+        "label": "Format",
+        "text": "11-minute short, 4K, stereo sound."
+      },
+      {
+        "label": "Contribution",
+        "text": "Direction, cinematography, and editing."
+      }
+    ],
+    "images": {
+      "a": "",
+      "b": "",
+      "c": ""
+    },
+    "runtime": "11 min",
+    "video": "",
+    "credits": [
+      {
+        "role": "Director & editor",
+        "name": "Bernard Aopare"
+      },
+      {
+        "role": "Cinematography",
+        "name": "Bernard Aopare"
+      },
+      {
+        "role": "Sound",
+        "name": "Collaborator name"
+      },
+      {
+        "role": "Music",
+        "name": "Collaborator name"
+      }
+    ],
+    "decisions": [
+      {
+        "title": "Shoot only at dawn",
+        "text": "Every exterior was filmed before 8 am, when the haze is thickest."
+      },
+      {
+        "title": "No narration",
+        "text": "Ambient sound carries the story so the images can lead."
+      },
+      {
+        "title": "Edit to the light",
+        "text": "Scenes are ordered by how much the haze lifts, not by location."
+      }
+    ],
+    "made": "An eleven-minute short shot over one season, edited to the pace of the haze lifting each morning.",
+    "outcome": "Screened at local community events and shared online.",
+    "reflection": "Next time I’d record more wild sound on location; it became the film’s backbone."
+  },
+  {
+    "slug": "hand-art-center",
+    "title": "Hand Art Center",
+    "discipline": "Photography",
+    "when": "2026",
+    "featured": true,
+    "role": "Photography",
+    "client": "Hand Art Center, Stetson University",
+    "summary": "Photographs of the Hand Art Center at Stetson University: the galleries, the light, and the work on the walls.",
+    "media": "gallery photograph",
+    "cover": "/images/projects/hand-art-center/cover.jpg",
+    "hero": "/images/projects/hand-art-center/hero.jpg",
+    "heroStyle": "image",
+    "showcase": "photo",
+    "noticed": "A gallery is designed to disappear. The walls, the light, and the space all step back so the art can lead.",
+    "facts": [
+      {
+        "label": "Series statement",
+        "text": "A study of how the Hand Art Center frames the work it holds, and the people who stop to look."
+      },
+      {
+        "label": "Context",
+        "text": "Shot on location at the Hand Art Center, Stetson University, in DeLand, Florida."
+      },
+      {
+        "label": "Credits",
+        "text": "Photography and editing by Bernard Aopare."
+      }
+    ],
+    "images": {
+      "a": "",
+      "b": "",
+      "c": ""
+    },
+    "gallery": [
+      {
+        "src": "/images/projects/hand-art-center/01.jpg",
+        "caption": "01 — admiration"
+      },
+      {
+        "src": "/images/projects/hand-art-center/02.jpg",
+        "caption": "02 — picture in picture"
+      },
+      {
+        "src": "/images/projects/hand-art-center/03.jpg",
+        "caption": "03 — Wall and light"
+      },
+      {
+        "src": "/images/projects/hand-art-center/04.jpg",
+        "caption": "04 — two in one"
+      },
+      {
+        "src": "/images/projects/hand-art-center/05.jpg",
+        "caption": "05 — alone"
+      },
+      {
+        "src": "/images/projects/hand-art-center/06.jpg",
+        "caption": "06 — dialogue"
+      }
+    ],
+    "decisions": [
+      {
+        "title": "Let the room lead",
+        "text": "Wide frames show the gallery as a space first, before any single piece."
+      },
+      {
+        "title": "Work with the gallery light",
+        "text": "No flash: the lighting designed for the art also shapes every photograph."
+      },
+      {
+        "title": "Include the viewer",
+        "text": "A visitor in the frame gives the work scale and shows how people meet it."
+      }
+    ],
+    "made": "A photo series of the Hand Art Center’s galleries, details, and visitors.",
+    "outcome": "An edited series documenting the gallery and its exhibitions.",
+    "reflection": "Galleries are lit for the art, not the camera. The strongest frames came from waiting: for the room to empty, or for someone to stop and look."
+  },
+  {
+    "slug": "last-light",
+    "title": "Last light",
+    "discipline": "Photography",
+    "when": "October 2026",
+    "featured": false,
+    "role": "Portrait photography",
+    "client": "Portrait session",
+    "summary": "A golden-hour portrait session in white, with wildflowers and the sun behind her.",
+    "media": "portrait",
+    "cover": "/images/projects/last-light/cover.jpg",
+    "hero": "",
+    "heroStyle": "image",
+    "showcase": "photo",
+    "noticed": "In the last hour before sunset, a white dress works like a reflector: it takes on the colour of the light and throws it back onto her face.",
+    "facts": [
+      {
+        "label": "Series statement",
+        "text": "One subject, one colour, and one hour of light, photographed from every side of the sun."
+      },
+      {
+        "label": "Context",
+        "text": "Shot outdoors in the hour before sunset, with natural light only: no flash, no reflectors."
+      },
+      {
+        "label": "Styling",
+        "text": "All white: a white dress and a bouquet of white wildflowers, with flowers in her hair."
+      },
+      {
+        "label": "Credits",
+        "text": "Photography and editing by Bernard Aopare."
+      }
+    ],
+    "images": {
+      "a": "",
+      "b": "",
+      "c": ""
+    },
+    "gallery": [
+      {
+        "src": "/images/projects/last-light/01.jpg",
+        "caption": "01 — Facing the light"
+      },
+      {
+        "src": "/images/projects/last-light/02.jpg",
+        "caption": "02 — Seated on the grass"
+      },
+      {
+        "src": "/images/projects/last-light/03.jpg",
+        "caption": "03 — Close — light on her face"
+      }
+    ],
+    "decisions": [
+      {
+        "title": "Shoot into the sun",
+        "text": "With the sun behind her, the light rims her hair and lifts the flowers off the background."
+      },
+      {
+        "title": "Then turn her toward it",
+        "text": "Facing the low sun, the warm light falls straight onto her face for the close portraits."
+      },
+      {
+        "title": "Change height, not location",
+        "text": "Standing, seated on the grass, and close up: new angles in one spot kept the light consistent."
+      }
+    ],
+    "made": "A portrait set that moves from backlit standing frames to seated and close-up portraits as the sun went down.",
+    "outcome": "Delivered to the client as an edited gallery.",
+    "reflection": "The light changes fast in the last half hour, so the close-ups came last, when the sun was low enough to light her face directly."
+  },
+  {
+    "slug": "grad-portraits",
+    "title": "Grad portraits",
+    "discipline": "Photography",
+    "when": "2026",
+    "featured": false,
+    "role": "Portrait photography",
+    "client": "Graduates, Class of 2026",
+    "summary": "A collection of graduation portrait sessions from 2026, each shaped around a different graduate.",
+    "media": "portrait",
+    "cover": "/images/projects/grad-portraits/cover.jpg",
+    "hero": "/images/projects/grad-portraits/cover.jpg",
+    "heroStyle": "image",
+    "showcase": "photo",
+    "noticed": "Every grad shoot celebrates the same milestone, but no two graduates want to remember it the same way.",
+    "facts": [
+      {
+        "label": "Series statement",
+        "text": "Portraits of graduates at the moment one chapter closes and the next begins."
+      },
+      {
+        "label": "Context",
+        "text": "Several individual sessions shot across 2026, each planned with the graduate."
+      },
+      {
+        "label": "Credits",
+        "text": "Photography and editing by Bernard Aopare."
+      }
+    ],
+    "images": {
+      "a": "",
+      "b": "",
+      "c": ""
+    },
+    "gallery": [
+      {
+        "src": "/images/projects/grad-portraits/01.jpg",
+        "caption": "01"
+      },
+      {
+        "src": "/images/projects/grad-portraits/02.jpg",
+        "caption": "02"
+      },
+      {
+        "src": "/images/projects/grad-portraits/03.jpg",
+        "caption": "03"
+      },
+      {
+        "src": "/images/projects/grad-portraits/04.jpg",
+        "caption": "04"
+      },
+      {
+        "src": "/images/projects/grad-portraits/05.jpg",
+        "caption": "05"
+      },
+      {
+        "src": "/images/projects/grad-portraits/06.jpg",
+        "caption": "06"
+      },
+      {
+        "src": "/images/projects/grad-portraits/07.jpg",
+        "caption": "07"
+      },
+      {
+        "src": "/images/projects/grad-portraits/08.jpg",
+        "caption": "08"
+      },
+      {
+        "src": "/images/projects/grad-portraits/09.jpg",
+        "caption": "09"
+      },
+      {
+        "src": "/images/projects/grad-portraits/10.jpg",
+        "caption": "10"
+      },
+      {
+        "src": "/images/projects/grad-portraits/11.jpg",
+        "caption": "11"
+      }
+    ],
+    "decisions": [
+      {
+        "title": "Start with the person",
+        "text": "Each session begins with what the graduate wants to remember, then the locations follow."
+      },
+      {
+        "title": "Places that mean something",
+        "text": "Spots on campus tied to their years there make the portraits personal, not generic."
+      },
+      {
+        "title": "Posed, then candid",
+        "text": "Classic cap-and-gown frames first, then room for laughter, family, and celebration."
+      }
+    ],
+    "made": "A set of graduation portrait sessions, each edited as its own gallery.",
+    "outcome": "Delivered to each graduate as an edited gallery.",
+    "reflection": "The best frames came after the formal shots, once the graduate stopped posing and started celebrating."
+  },
+  {
+    "slug": "ba-identity",
+    "title": "Bernard Aopare identity",
+    "discipline": "Graphic design",
+    "when": "2026",
+    "featured": true,
+    "role": "Brand identity design",
+    "client": "Self-initiated",
+    "summary": "A personal identity built on one idea: design begins with seeing.",
+    "media": "b.a identity system",
+    "cover": "/images/projects/ba-identity/cover.jpg",
+    "hero": "",
+    "heroStyle": "ba-mark",
+    "showcase": "ba-identity",
+    "noticed": "My initials, b.a, already contained a pair of lenses: two circles, a stem on either side, and a point between them.",
+    "facts": [
+      {
+        "label": "Brief",
+        "text": "One identity that holds product design, graphic design, film, and photography together."
+      },
+      {
+        "label": "Concept",
+        "text": "A way of seeing. The b.a mark reads as initials first and as eyes or lenses second."
+      },
+      {
+        "label": "Typography",
+        "text": "Instrument Sans for reading, JetBrains Mono for captions, and a lowercase Montserrat wordmark."
+      },
+      {
+        "label": "Visual system",
+        "text": "Warm white and ink, stone and deep blue as support, viewfinder frames, and paired forms."
+      }
+    ],
+    "images": {
+      "a": "",
+      "b": "",
+      "c": ""
+    },
+    "decisions": [
+      {
+        "title": "Keep the original construction",
+        "text": "The refinement thickened the stems, opened the gap between lenses, and set the dot on the baseline without changing the idea."
+      },
+      {
+        "title": "A small-size cut",
+        "text": "At 32 px and below, a heavier version keeps the two lenses from fusing."
+      },
+      {
+        "title": "Let the work supply colour",
+        "text": "The identity stays black and white so photographs, films, and products carry the colour."
+      }
+    ],
+    "made": "A refined mark, lockups, a colour and type system, graphic language, motion principles, a voice guide, and applications from avatars to business cards.",
+    "outcome": "The system now runs across this portfolio, my social profiles, and my printed materials.",
+    "reflection": "Designing for myself was hardest at the start; writing the concept down first made every later decision easier.",
+    "link": {
+      "url": "/brand/bernard-aopare",
+      "label": "View the brand guidelines"
+    }
+  },
+  {
+    "slug": "hatter-pantry",
+    "title": "Hatter Pantry",
+    "discipline": "Graphic design",
+    "when": "2024",
+    "featured": false,
+    "role": "Logo design",
+    "client": "Stetson University",
+    "summary": "A logo for Stetson University’s Hatter Pantry: a recyclable paper grocery bag, filled and ready to take home.",
+    "media": "logo",
+    "cover": "/images/projects/hatter-pantry/cover.jpg",
+    "hero": "/images/logos/hatter-pantry-logo.svg",
+    "heroStyle": "hatter-logo",
+    "showcase": "hatter-pantry",
+    "noticed": "A pantry is about what you carry home. A full grocery bag says that before anyone reads a word.",
+    "facts": [
+      {
+        "label": "Brief",
+        "text": "A logo for the Hatter Pantry at Stetson University that feels welcoming, not institutional."
+      },
+      {
+        "label": "Concept",
+        "text": "A recyclable paper shopping bag with groceries showing over the top: carrots, milk, a can, and bread."
+      },
+      {
+        "label": "Typography",
+        "text": "A heavy slab serif for the name, with Stetson University set in small capitals beneath."
+      },
+      {
+        "label": "Colour",
+        "text": "One fresh green, so the mark works in a single colour on anything."
+      }
+    ],
+    "images": {
+      "a": "/images/logos/hatter-pantry-logo.svg",
+      "b": "/images/logos/hatter-pantry-concept.svg",
+      "c": "/images/logos/hatter-pantry-logo-white.svg"
+    },
+    "decisions": [
+      {
+        "title": "Choose the simpler concept",
+        "text": "The second concept put the Stetson hat on top for the Hatters, but its frames and extra details made it hard to read."
+      },
+      {
+        "title": "The bag is the message",
+        "text": "A paper bag says groceries, take-home, and recyclable at once, with no explanation needed."
+      },
+      {
+        "title": "Keep the hat, smaller",
+        "text": "The hat sits inside the bag above the name, so the Hatters link stays without competing with the groceries."
+      }
+    ],
+    "made": "A one-colour primary logo, a reversed version, and an explored alternative built around the Stetson hat.",
+    "outcome": "The paper-bag logo was chosen as the Hatter Pantry’s mark.",
+    "reflection": "The hat concept told more of the school’s story, but simple won: a pantry logo has to be understood at a glance.",
+    "link": {
+      "url": "/brand/hatter-pantry",
+      "label": "View the brand guidelines"
+    }
+  },
+  {
+    "slug": "kente",
+    "title": "Kente & Co.",
+    "discipline": "Graphic design",
+    "when": "2024",
+    "featured": false,
+    "role": "Brand identity design",
+    "client": "Kente & Co.",
+    "summary": "An identity for a textile studio, built from the grid of the loom.",
+    "media": "identity spread",
+    "cover": "",
+    "hero": "",
+    "heroStyle": "image",
+    "showcase": "graphic",
+    "noticed": "The weaving grid already contained the studio’s logic: strips, rhythm, and repetition.",
+    "facts": [
+      {
+        "label": "Brief",
+        "text": "A modern identity that respects the craft without imitating pattern."
+      },
+      {
+        "label": "Concept",
+        "text": "Strip widths from the loom become the grid for every layout."
+      },
+      {
+        "label": "Typography",
+        "text": "A narrow grotesk paired with generous spacing."
+      },
+      {
+        "label": "Visual system",
+        "text": "Modular bands, a restrained palette, and photography of hands at work."
+      }
+    ],
+    "images": {
+      "a": "",
+      "b": "",
+      "c": ""
+    },
+    "decisions": [
+      {
+        "title": "Grid over pattern",
+        "text": "Using the loom’s structure avoided turning cultural pattern into decoration."
+      },
+      {
+        "title": "Muted base colours",
+        "text": "The textiles provide colour; the identity stays quiet."
+      },
+      {
+        "title": "Flexible bands",
+        "text": "One system scales from labels to signage."
+      }
+    ],
+    "made": "A modular identity system, typographic scale, and packaging range drawn from strip widths.",
+    "outcome": "Rolled out across packaging, signage, and the studio’s website.",
+    "reflection": "Testing on real fabric tags early would have saved a round of print revisions.",
+    "link": {
+      "url": "",
+      "label": "View the brand guidelines"
+    }
+  },
+  {
+    "slug": "transit",
+    "title": "Transit wayfinding",
+    "discipline": "Product design",
+    "when": "2024",
+    "featured": false,
+    "role": "Research and service design",
+    "client": "City transport pilot",
+    "summary": "Helping first-time riders understand an informal bus network.",
+    "media": "prototype",
+    "cover": "",
+    "hero": "",
+    "heroStyle": "image",
+    "showcase": "product",
+    "noticed": "Regular riders navigated by landmarks, not stop names.",
+    "facts": [
+      {
+        "label": "Problem",
+        "text": "New riders couldn’t tell which bus to take or where to get off."
+      },
+      {
+        "label": "Users",
+        "text": "First-time and occasional riders, including visitors."
+      },
+      {
+        "label": "Constraints",
+        "text": "Unofficial stops, limited data, and low-end phones."
+      }
+    ],
+    "found": "Riders described routes as sequences of landmarks, such as a market, a church, or a junction.",
+    "changed": "Route search and signage were rebuilt around landmarks instead of stop codes.",
+    "images": {
+      "a": "",
+      "b": "",
+      "c": ""
+    },
+    "decisions": [
+      {
+        "title": "Landmarks first",
+        "text": "Routes are described by places people already know."
+      },
+      {
+        "title": "Works offline",
+        "text": "Route data downloads once and works without a connection."
+      },
+      {
+        "title": "Signage as interface",
+        "text": "Terminal signs mirror the app so both teach the same model."
+      }
+    ],
+    "made": "A landmark-based route finder and signage prototype tested at three terminals.",
+    "outcome": "Riders in testing chose the right bus more often with the landmark prototype.",
+    "reflection": "Working with drivers sooner would have surfaced route changes we missed.",
+    "caseStudy": "transit"
+  },
+  {
+    "slug": "portraits",
+    "title": "Studio portraits",
+    "discipline": "Photography",
+    "when": "2023",
+    "featured": false,
+    "role": "Portrait photography",
+    "client": "Various",
+    "summary": "Portraits of makers in the spaces where they work.",
+    "media": "portrait",
+    "cover": "",
+    "hero": "",
+    "heroStyle": "image",
+    "showcase": "photo",
+    "noticed": "People relax when they are photographed beside their tools.",
+    "facts": [
+      {
+        "label": "Series statement",
+        "text": "Portraits that let the workspace describe the person."
+      },
+      {
+        "label": "Context",
+        "text": "Ongoing series, shot on location with natural light."
+      },
+      {
+        "label": "Credits",
+        "text": "Photography by Bernard Aopare."
+      }
+    ],
+    "images": {
+      "a": "",
+      "b": "",
+      "c": ""
+    },
+    "gallery": [
+      {
+        "src": "",
+        "caption": "01 — Opening frame"
+      },
+      {
+        "src": "",
+        "caption": "02 — Detail"
+      },
+      {
+        "src": "",
+        "caption": "03 — Wide"
+      },
+      {
+        "src": "",
+        "caption": "04 — Portrait"
+      },
+      {
+        "src": "",
+        "caption": "05 — Close"
+      },
+      {
+        "src": "",
+        "caption": "06 — Closing frame"
+      }
+    ],
+    "decisions": [
+      {
+        "title": "Their space, their light",
+        "text": "No studio lighting; each portrait uses the workshop as found."
+      },
+      {
+        "title": "Tools in frame",
+        "text": "Every portrait includes something the person makes or uses."
+      },
+      {
+        "title": "Unhurried sessions",
+        "text": "Shoots begin with conversation, not the camera."
+      }
+    ],
+    "made": "An ongoing portrait series shot on location with natural light.",
+    "outcome": "Used by several makers for press and their own websites.",
+    "reflection": "The quietest moments between frames were often the best ones."
+  },
+  {
+    "slug": "type-poster",
+    "title": "Seeing in pairs",
+    "discipline": "Graphic design",
+    "when": "2023",
+    "featured": false,
+    "role": "Poster design",
+    "client": "Design week",
+    "summary": "A poster series exploring paired forms and changes in perspective.",
+    "media": "poster",
+    "cover": "",
+    "hero": "",
+    "heroStyle": "image",
+    "showcase": "graphic",
+    "noticed": "Two identical shapes read differently depending on what sits between them.",
+    "facts": [
+      {
+        "label": "Brief",
+        "text": "A poster series for a design week theme on perception."
+      },
+      {
+        "label": "Concept",
+        "text": "Two circles and a line, recombined six ways."
+      },
+      {
+        "label": "Typography",
+        "text": "A single sans serif in one weight."
+      },
+      {
+        "label": "Visual system",
+        "text": "A strict grid and a two-colour screen print."
+      }
+    ],
+    "images": {
+      "a": "",
+      "b": "",
+      "c": ""
+    },
+    "decisions": [
+      {
+        "title": "Limit the parts",
+        "text": "Restricting every poster to the same three shapes made the variations visible."
+      },
+      {
+        "title": "Two inks",
+        "text": "Screen printing in two colours kept the series coherent."
+      },
+      {
+        "title": "Text last",
+        "text": "Type sits at the edge so the forms carry the message."
+      }
+    ],
+    "made": "Six screen-printed posters, each built from two circles and a single line.",
+    "outcome": "Displayed across the festival venues and sold as a set.",
+    "reflection": "This series became the starting point for my own b.a mark."
+  },
+  {
+    "slug": "night-shift",
+    "title": "Night shift",
+    "discipline": "Film",
+    "when": "2022",
+    "featured": false,
+    "role": "Cinematography",
+    "client": "Documentary",
+    "summary": "A documentary about the people who keep a city running after dark.",
+    "media": "film still",
+    "cover": "",
+    "hero": "",
+    "heroStyle": "film",
+    "showcase": "film",
+    "noticed": "At night, work is lit by whatever is available: phones, fridges, headlights.",
+    "facts": [
+      {
+        "label": "Synopsis",
+        "text": "Night workers describe the city they see while others sleep."
+      },
+      {
+        "label": "Format",
+        "text": "24-minute documentary."
+      },
+      {
+        "label": "Contribution",
+        "text": "Cinematography."
+      }
+    ],
+    "images": {
+      "a": "",
+      "b": "",
+      "c": ""
+    },
+    "runtime": "24 min",
+    "video": "",
+    "credits": [
+      {
+        "role": "Director",
+        "name": "Collaborator name"
+      },
+      {
+        "role": "Cinematography",
+        "name": "Bernard Aopare"
+      },
+      {
+        "role": "Editor",
+        "name": "Collaborator name"
+      },
+      {
+        "role": "Sound",
+        "name": "Collaborator name"
+      }
+    ],
+    "decisions": [
+      {
+        "title": "Practical light only",
+        "text": "Each scene is lit by sources already present in the space."
+      },
+      {
+        "title": "Handheld, close",
+        "text": "A small rig kept the crew unobtrusive."
+      },
+      {
+        "title": "Long takes",
+        "text": "Interviews run uncut where possible to keep their rhythm."
+      }
+    ],
+    "made": "Cinematography for a 24-minute documentary, shot entirely with practical light.",
+    "outcome": "Completed and screened by the production team.",
+    "reflection": "Scouting each location at night beforehand made the practical-light approach possible."
+  }
+]

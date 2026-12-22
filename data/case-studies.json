@@ -1,0 +1,356 @@
+[
+  {
+    "headline": "Helping people see upcoming payments before they leave their account.",
+    "overview": "Ledger is a mobile banking app for salaried customers managing bills, subscriptions, and transfers. I redesigned the home experience so people could anticipate upcoming payments instead of reacting to them after the fact.",
+    "details": [
+      {
+        "label": "My contribution",
+        "text": "UX research, interaction design, UI design, and prototyping"
+      },
+      {
+        "label": "Context",
+        "text": "Client project"
+      },
+      {
+        "label": "Team",
+        "text": "Product manager, two engineers, content designer"
+      },
+      {
+        "label": "Timeline",
+        "text": "12 weeks, 2026"
+      },
+      {
+        "label": "Status",
+        "text": "Prototype tested; in development"
+      },
+      {
+        "label": "Project link",
+        "text": "Interactive prototype"
+      }
+    ],
+    "heroCaption": "The redesigned home screen: the next seven days of payments sit above the balance.",
+    "challenge": "Customers needed to know what was about to leave their account because scheduled payments and subscriptions arrived without warning. The challenge was to make upcoming payments visible at a glance within the existing app architecture and a fixed release window.",
+    "challengeItems": [
+      {
+        "label": "Context",
+        "text": "Support tickets about unexpected payments and overdraft fees were rising each quarter."
+      },
+      {
+        "label": "Brief",
+        "text": "Redesign the home screen so customers understand what’s coming, not only what’s left."
+      },
+      {
+        "label": "Success",
+        "text": "Customers can name their next payment and act on it in under a minute."
+      },
+      {
+        "label": "Constraints",
+        "text": "Existing payment data, a fixed release window, and WCAG 2.2 AA requirements."
+      }
+    ],
+    "method": "I interviewed eight existing customers remotely, reviewed three months of support tickets with the support lead, and mapped how participants checked their accounts across a typical week.",
+    "findings": [
+      {
+        "finding": "People knew their balance but not their next payments.",
+        "evidence": "7 of 8 participants stated their balance within a few pounds; only 2 could name their next three payments.",
+        "implication": "The home screen needed to lead with what’s coming, not only what’s left."
+      },
+      {
+        "finding": "The projected-balance chart was misread.",
+        "evidence": "In usability sessions, 5 of 8 participants read the projection as their current balance.",
+        "implication": "Replace the chart with plain-language amounts."
+      },
+      {
+        "finding": "Surprises came from subscriptions, not bills.",
+        "evidence": "Most unexpected-payment tickets referred to subscriptions people had forgotten.",
+        "implication": "Subscriptions needed to be grouped and easy to pause."
+      }
+    ],
+    "decisions": [
+      {
+        "decision": "Lead the home screen with the next seven days.",
+        "reasoning": "It answers the question people were actually asking — “what’s about to happen?” — before the balance.",
+        "tradeoff": "I considered a calendar view, but it hid amounts and added a tap for the most common task.",
+        "evidence": "Sketch comparison: calendar vs. timeline",
+        "image": ""
+      },
+      {
+        "decision": "Replace the projection chart with “Left after bills”.",
+        "reasoning": "One plain-language figure was understood immediately in testing.",
+        "tradeoff": "We lost the at-a-glance trend; it moved to a secondary insights screen.",
+        "evidence": "Before-and-after of the balance module",
+        "image": ""
+      },
+      {
+        "decision": "Move, pause, or cancel payments in place.",
+        "reasoning": "Keeping actions on the timeline removed three screens from the most common fix.",
+        "tradeoff": "More complex states per row; we limited actions to three to keep rows scannable.",
+        "evidence": "Prototype frames of the in-row actions",
+        "image": ""
+      }
+    ],
+    "iterations": [
+      {
+        "finding": "Participants missed payments due later in the week.",
+        "change": "Grouped payments by day with sticky day headers.",
+        "why": "Day labels gave the list a clear rhythm and made scanning easier.",
+        "followup": "Verified in round three; all participants found Friday’s payment."
+      },
+      {
+        "finding": "“Pause” was confused with “cancel”.",
+        "change": "Renamed to “Skip this payment” and added a confirmation.",
+        "why": "The new label described the outcome, not the mechanism.",
+        "followup": "Not yet tested with screen-reader users."
+      },
+      {
+        "finding": "Amounts were hard to compare.",
+        "change": "Right-aligned amounts in tabular figures.",
+        "why": "Aligned numbers can be scanned as a column.",
+        "followup": "Checked at 200% text size."
+      }
+    ],
+    "beforeCaption": "original home screen led by a projected-balance chart.",
+    "afterCaption": "tested design led by the next seven days of payments.",
+    "finalIntro": "The final design brings upcoming payments to the front of the app and keeps the fix for a surprise payment within the same screen.",
+    "finals": [
+      {
+        "title": "Home timeline",
+        "caption": "The next seven days, grouped by day, with “Left after bills” at the top.",
+        "image": ""
+      },
+      {
+        "title": "Skip a payment",
+        "caption": "An in-row action with a clear confirmation of what will happen.",
+        "image": ""
+      },
+      {
+        "title": "Subscriptions",
+        "caption": "All recurring payments in one place, sorted by next charge.",
+        "image": ""
+      }
+    ],
+    "result": "In the final testing round, participants found their next payment faster and described the app as calmer.",
+    "evidence": "Observed in moderated sessions with eight customers across three rounds, compared with the original design.",
+    "limit": "Not yet measured in production; support-ticket volume will be tracked after launch.",
+    "reflection": [
+      {
+        "label": "What worked",
+        "text": "Starting from support tickets grounded every decision in real problems."
+      },
+      {
+        "label": "What remains",
+        "text": "The timeline gets long for people with many small payments."
+      },
+      {
+        "label": "What I’d do differently",
+        "text": "Involve the support team from week one; their call logs held patterns we only found later."
+      },
+      {
+        "label": "Next step",
+        "text": "Test whether people can find their next payment without relying on colour."
+      }
+    ],
+    "credits": [
+      {
+        "role": "Product design",
+        "name": "Bernard Aopare"
+      },
+      {
+        "role": "Product management",
+        "name": "Collaborator name"
+      },
+      {
+        "role": "Engineering",
+        "name": "Collaborator names"
+      },
+      {
+        "role": "Content design",
+        "name": "Collaborator name"
+      }
+    ],
+    "linkLabel": "View prototype",
+    "slug": "ledger",
+    "project": "ledger",
+    "heroImage": "",
+    "beforeImage": "",
+    "afterImage": "",
+    "linkUrl": ""
+  },
+  {
+    "headline": "Helping first-time riders find the right bus using places they already know.",
+    "overview": "An informal bus network carries most of the city’s commuters, but it has no official map. I researched how regular riders navigate and designed a landmark-based route finder and matching terminal signage.",
+    "details": [
+      {
+        "label": "My contribution",
+        "text": "Field research, service design, interaction design, and signage prototypes"
+      },
+      {
+        "label": "Context",
+        "text": "City transport pilot"
+      },
+      {
+        "label": "Team",
+        "text": "Researcher, transport planner, two developers"
+      },
+      {
+        "label": "Timeline",
+        "text": "10 weeks, 2024"
+      },
+      {
+        "label": "Status",
+        "text": "Pilot at three terminals"
+      },
+      {
+        "label": "Project link",
+        "text": "Prototype walkthrough"
+      }
+    ],
+    "heroCaption": "Route finder and terminal signage designed as one system.",
+    "challenge": "First-time riders needed to know which bus to take and where to get off because stops have no official names. The challenge was to make an informal network understandable without changing how it operates.",
+    "challengeItems": [
+      {
+        "label": "Context",
+        "text": "Visitors and new residents relied on asking strangers or drivers."
+      },
+      {
+        "label": "Brief",
+        "text": "Design tools that help new riders plan and complete a trip with confidence."
+      },
+      {
+        "label": "Success",
+        "text": "A new rider can choose the right bus and get off at the right place unaided."
+      },
+      {
+        "label": "Constraints",
+        "text": "Unofficial stops, changing routes, limited data, and low-end phones."
+      }
+    ],
+    "method": "I rode twelve routes with regular commuters, interviewed six drivers and conductors, and ran intercept interviews with first-time riders at three terminals.",
+    "findings": [
+      {
+        "finding": "Regular riders navigate by landmarks.",
+        "evidence": "Every commuter described routes as sequences of places — a market, a church, a junction.",
+        "implication": "Use landmarks as the primary way to describe routes."
+      },
+      {
+        "finding": "Conductors announce landmarks, not stops.",
+        "evidence": "Observed on all twelve rides.",
+        "implication": "The app and signs should match what riders hear on board."
+      },
+      {
+        "finding": "Connectivity drops at terminals.",
+        "evidence": "Signal was weak or absent at two of three terminals.",
+        "implication": "Route data must work offline."
+      }
+    ],
+    "decisions": [
+      {
+        "decision": "Describe every route as a sequence of landmarks.",
+        "reasoning": "It mirrors how riders and conductors already talk about the network.",
+        "tradeoff": "Stop codes are more precise but meant nothing to riders.",
+        "evidence": "Route card: stop codes vs. landmarks",
+        "image": ""
+      },
+      {
+        "decision": "Download once, work offline.",
+        "reasoning": "Planning had to work where riders actually stand.",
+        "tradeoff": "Updates are less frequent; we added a visible “last updated” date.",
+        "evidence": "Offline state and update banner",
+        "image": ""
+      },
+      {
+        "decision": "Design signage and app as one system.",
+        "reasoning": "Seeing the same landmark names in both places teaches the model faster.",
+        "tradeoff": "Signage is slower to update than the app.",
+        "evidence": "Terminal sign prototype beside the app",
+        "image": ""
+      }
+    ],
+    "iterations": [
+      {
+        "finding": "Riders didn’t know when to get off.",
+        "change": "Added a “get off after” landmark to each trip.",
+        "why": "Riders needed a cue they could see from the window.",
+        "followup": "Confirmed in field testing on two routes."
+      },
+      {
+        "finding": "Icons for landmarks were ambiguous.",
+        "change": "Paired every icon with a short name.",
+        "why": "Names were recognised faster than symbols alone.",
+        "followup": "Still testing with riders who read little English."
+      },
+      {
+        "finding": "Signs were read from too far away.",
+        "change": "Increased type size and reduced each sign to three routes.",
+        "why": "Legibility at distance mattered more than completeness.",
+        "followup": "Checked at the busiest terminal."
+      }
+    ],
+    "beforeCaption": "early route card using stop codes.",
+    "afterCaption": "landmark-based route card used in the pilot.",
+    "finalIntro": "The final system pairs a lightweight offline route finder with terminal signs that use the same landmark language.",
+    "finals": [
+      {
+        "title": "Plan a trip",
+        "caption": "Choose where you’re going by landmark; the app suggests a bus.",
+        "image": ""
+      },
+      {
+        "title": "On board",
+        "caption": "A simple checklist of landmarks with a clear “get off after” cue.",
+        "image": ""
+      },
+      {
+        "title": "Terminal signage",
+        "caption": "Large, three-route signs that match the app’s landmark names.",
+        "image": ""
+      }
+    ],
+    "result": "Riders in testing chose the correct bus more often with the landmark prototype than with the stop-code version.",
+    "evidence": "Field tests with first-time riders at three terminals, comparing both versions.",
+    "limit": "Long-term use and route-change accuracy have not yet been measured.",
+    "reflection": [
+      {
+        "label": "What worked",
+        "text": "Riding the routes revealed the landmark model faster than interviews alone."
+      },
+      {
+        "label": "What remains",
+        "text": "Keeping landmark data current as routes change."
+      },
+      {
+        "label": "What I’d do differently",
+        "text": "Work with drivers sooner; they knew about route changes we missed."
+      },
+      {
+        "label": "Next step",
+        "text": "Test a version for riders who read little English."
+      }
+    ],
+    "credits": [
+      {
+        "role": "Service and interaction design",
+        "name": "Bernard Aopare"
+      },
+      {
+        "role": "Research",
+        "name": "Collaborator name"
+      },
+      {
+        "role": "Transport planning",
+        "name": "Collaborator name"
+      },
+      {
+        "role": "Development",
+        "name": "Collaborator names"
+      }
+    ],
+    "linkLabel": "View prototype walkthrough",
+    "slug": "transit",
+    "project": "transit",
+    "heroImage": "",
+    "beforeImage": "",
+    "afterImage": "",
+    "linkUrl": ""
+  }
+]
