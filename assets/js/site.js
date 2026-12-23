@@ -103,3 +103,12 @@ const BA = (() => {
 
   return { esc, mark, drawMarks, media, chrome, intro, carousel, json, slugFrom };
 })();
+
+/* Back links: return to the previous page on this site, otherwise go to the link's href. */
+document.addEventListener('click', (e) => {
+  const a = e.target.closest && e.target.closest('a[data-back]');
+  if (!a) return;
+  let same = false;
+  try { same = document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1; } catch (err) {}
+  if (same) { e.preventDefault(); history.back(); }
+});
