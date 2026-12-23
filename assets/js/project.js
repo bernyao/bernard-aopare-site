@@ -7,7 +7,7 @@
   const slug = BA.slugFrom('work');
   const p = projects.find((x) => x.slug === slug);
   const main = document.getElementById('main');
-  if (!p) { main.innerHTML = `<section class="wrap" style="padding:120px var(--pad)"><h1 class="display">Not found.</h1><p class="lead" style="margin-top:24px"><a href="/#work">← Back to all work</a></p></section>`; return; }
+  if (!p) { main.innerHTML = `<section class="wrap" style="padding:120px var(--pad)"><h1 class="display">Not found.</h1><p style="margin-top:24px"><a class="back-link" href="/#work"><span class="arr" aria-hidden="true">←</span>Back to all work</a></p></section>`; return; }
   document.title = `${p.title} — Bernard Aopare`;
 
   const same = projects.filter((x) => x.discipline === p.discipline);
@@ -86,7 +86,7 @@
 
   main.innerHTML = `
     <section class="wrap stack" style="--gap:24px;padding-top:clamp(40px,6vw,88px);padding-bottom:40px">
-      <div class="row" style="align-items:baseline"><a class="mono" href="/#work">← ${esc(p.discipline)} work</a><span class="mono">${esc(p.when)}</span></div>
+      <div class="row" style="align-items:center"><a class="back-link" href="/#work" data-back><span class="arr" aria-hidden="true">←</span>${esc(p.discipline)} work</a><span class="mono">${esc(p.when)}</span></div>
       <h1 class="display" tabindex="-1">${esc(p.title)}</h1>
       <p class="lead text2" style="max-width:760px">${esc(p.summary)}</p>
     </section>

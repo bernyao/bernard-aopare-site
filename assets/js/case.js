@@ -6,7 +6,7 @@
   const slug = BA.slugFrom('case');
   const c = cases.find((x) => x.slug === slug);
   const main = document.getElementById('main');
-  if (!c) { main.innerHTML = `<section class="wrap" style="padding:120px var(--pad)"><h1 class="display">Not found.</h1><p class="lead" style="margin-top:24px"><a href="/#work">← Back to all work</a></p></section>`; return; }
+  if (!c) { main.innerHTML = `<section class="wrap" style="padding:120px var(--pad)"><h1 class="display">Not found.</h1><p style="margin-top:24px"><a class="back-link" href="/#work"><span class="arr" aria-hidden="true">←</span>Back to all work</a></p></section>`; return; }
   const p = projects.find((x) => x.slug === c.project) || {};
   const next = cases[(cases.indexOf(c) + 1) % cases.length];
   const nextP = projects.find((x) => x.slug === next.project) || {};
@@ -19,7 +19,7 @@
 
   main.innerHTML = `
     <section class="wrap stack" style="--gap:24px;padding-top:clamp(40px,6vw,88px);padding-bottom:40px">
-      <a class="mono" href="/work/${esc(p.slug)}" style="align-self:flex-start">← ${esc(p.title)} overview</a>
+      <a class="back-link" href="/work/${esc(p.slug)}" data-back style="align-self:flex-start"><span class="arr" aria-hidden="true">←</span>${esc(p.title)} overview</a>
       <span class="mono">Case study · ${esc(p.discipline)} · ${esc(p.when)}</span>
       <h1 class="display" tabindex="-1">${esc(p.title)}</h1>
       <p style="font-size:clamp(24px,2.6vw,36px);font-weight:500;letter-spacing:-.02em;line-height:1.15;max-width:900px;text-wrap:balance">${esc(c.headline)}</p>
