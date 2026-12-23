@@ -185,3 +185,11 @@ figure { display: flex; flex-direction: column; gap: 10px; }
 .back-link:hover{opacity:1}
 .back-link .arr{transition:transform 150ms ease}
 .back-link:hover .arr{transform:translateX(-3px)}
+
+/* Home: statement + contact call-to-action in one band */
+.band-cta{margin-top:clamp(48px,6vw,80px);padding-top:clamp(28px,3vw,40px);border-top:1px solid currentColor;display:flex;justify-content:space-between;align-items:flex-end;gap:24px 48px;flex-wrap:wrap}
+.band-cta > .stack{max-width:640px}
+.band .band-btn{display:inline-flex;align-items:center;gap:10px;flex-shrink:0;background:var(--bg);color:var(--ink);padding:14px 24px;border-radius:999px;font-weight:500;font-size:16px;border:1px solid var(--bg);transition:background-color 200ms,color 200ms}
+.band .band-btn span{transition:transform 200ms}
+.band .band-btn:hover{background:transparent;color:var(--bg)}
+.band .band-btn:hover span{transform:translateX(4px)}
