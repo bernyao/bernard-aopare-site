@@ -36,8 +36,8 @@ const BA = (() => {
   }
 
   /* An image box that shows a striped placeholder with a label until the image exists. */
-  function media(src, label, { cls = 'stripes', ratio = '4/3', fit = '', alt = '', style = '' } = {}) {
-    const img = src ? `<img src="${esc(src)}" alt="${esc(alt || label)}" loading="lazy" class="${fit}" onerror="this.remove()">` : '';
+  function media(src, label, { cls = 'stripes', ratio = '4/3', fit = '', alt = '', style = '', pos = '' } = {}) {
+    const img = src ? `<img src="${esc(src)}" alt="${esc(alt || label)}" loading="lazy" class="${fit}"${pos ? ` style="object-position:${esc(pos)}"` : ''} onerror="this.remove()">` : '';
     return `<div class="ph ${cls}" style="aspect-ratio:${ratio};${style}"><span class="ph-label">${esc(label)}</span>${img}</div>`;
   }
 

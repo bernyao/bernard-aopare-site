@@ -49,7 +49,7 @@
       <div class="stack" style="--gap:14px"><h2 class="mono" style="color:var(--ink)">Credits</h2><dl class="rule">${(p.credits || []).map((c) => `<div class="row" style="padding:12px 0;border-bottom:1px solid var(--line)"><dt class="muted" style="font-size:15px">${esc(c.role)}</dt><dd style="font-size:15px">${esc(c.name)}</dd></div>`).join('')}</dl></div></div>`);
   } else if (p.showcase === 'photo') {
     const g = p.gallery || [];
-    const item = (s, i, w) => `<figure style="${w}">${media(s.src, s.caption, { ratio: '4/5', alt: `${p.title} — ${s.caption}` })}<figcaption class="cap">${esc(s.caption)}</figcaption></figure>`;
+    const item = (s, i, w) => `<figure style="${w}">${media(s.src, s.caption, { ratio: '4/5', alt: `${p.title} — ${s.caption}`, pos: s.pos || p.photoPos || '' })}<figcaption class="cap">${esc(s.caption)}</figcaption></figure>`;
     const series = g.length > 3
       ? `<div class="track" id="seq" style="gap:12px;padding:0">${g.map((s, i) => item(s, i, 'flex:0 0 max(calc((100% - 24px) / 3), min(100%, 260px));min-width:0;scroll-snap-align:start;margin:0')).join('')}</div>
          <div class="row" style="margin-top:8px"><span class="mono" id="seq-count"></span><div style="display:flex;gap:8px"><button class="round-btn" id="seq-prev" aria-label="Previous photos">←</button><button class="round-btn" id="seq-next" aria-label="Next photos">→</button></div></div>`
