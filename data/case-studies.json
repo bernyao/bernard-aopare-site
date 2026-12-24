@@ -237,21 +237,21 @@
         "reasoning": "It mirrors how riders and conductors already talk about the network.",
         "tradeoff": "Stop codes are more precise but meant nothing to riders.",
         "evidence": "Route card: stop codes vs. landmarks",
-        "image": "/images/projects/transit/after.jpg"
+        "image": "/images/projects/transit/v2/after.jpg"
       },
       {
         "decision": "Download once, work offline.",
         "reasoning": "Planning had to work where riders actually stand.",
         "tradeoff": "Updates are less frequent; we added a visible “last updated” date.",
         "evidence": "Offline state and update banner",
-        "image": "/images/projects/transit/decision-offline.jpg"
+        "image": "/images/projects/transit/v2/decision-offline.jpg"
       },
       {
         "decision": "Design signage and app as one system.",
         "reasoning": "Seeing the same landmark names in both places teaches the model faster.",
         "tradeoff": "Signage is slower to update than the app.",
         "evidence": "Terminal sign prototype beside the app",
-        "image": "/images/projects/transit/decision-one-system.jpg"
+        "image": "/images/projects/transit/v2/decision-one-system.jpg"
       }
     ],
     "iterations": [
@@ -281,17 +281,17 @@
       {
         "title": "Plan a trip",
         "caption": "Choose where you’re going by landmark; the app suggests a bus.",
-        "image": "/images/projects/transit/routes.jpg"
+        "image": "/images/projects/transit/v2/routes.jpg"
       },
       {
         "title": "On board",
         "caption": "A simple checklist of landmarks with a clear “get off after” cue.",
-        "image": "/images/projects/transit/on-board.jpg"
+        "image": "/images/projects/transit/v2/on-board.jpg"
       },
       {
         "title": "Terminal signage",
         "caption": "Large, three-route signs that match the app’s landmark names.",
-        "image": "/images/projects/transit/signage.jpg"
+        "image": "/images/projects/transit/v2/signage.jpg"
       }
     ],
     "result": "Riders in testing chose the correct bus more often with the landmark prototype than with the stop-code version.",
@@ -324,59 +324,59 @@
     "linkLabel": "View prototype walkthrough",
     "slug": "transit",
     "project": "transit",
-    "heroImage": "/images/projects/transit/hero-3up.jpg",
-    "beforeImage": "/images/projects/transit/before.jpg",
-    "afterImage": "/images/projects/transit/after.jpg",
+    "heroImage": "/images/projects/transit/v2/hero-3up.jpg",
+    "beforeImage": "/images/projects/transit/v2/before.jpg",
+    "afterImage": "/images/projects/transit/v2/after.jpg",
     "linkUrl": "",
-    "moreScreensIntro": "Beyond the core trip, a real version needs search, planning with stops, recovery when things go wrong, and settings that make it usable for more people. These screens use a lighter, explore-first layout built on the same landmark system.",
+    "moreScreensIntro": "Beyond the core trip, a real version needs search, planning with stops, recovery when things go wrong, and settings that make it usable for more people. Every screen is built from one small design system: semantic color tokens, an Atkinson Hyperlegible type scale with a 12pt minimum, and shared components for buttons, chips, route badges and tab bars.",
     "moreScreens": [
       {
-        "image": "/images/projects/transit/screens/explore.jpg",
+        "image": "/images/projects/transit/v2/screens/explore.jpg",
         "title": "Explore",
         "caption": "Browse by landmark, not by stop name."
       },
       {
-        "image": "/images/projects/transit/screens/search.jpg",
+        "image": "/images/projects/transit/v2/screens/search.jpg",
         "title": "Search",
         "caption": "Landmarks first, then areas and stops."
       },
       {
-        "image": "/images/projects/transit/screens/plan-trip.jpg",
+        "image": "/images/projects/transit/v2/screens/plan-trip.jpg",
         "title": "Plan a trip",
         "caption": "Start, destination and up to three stops."
       },
       {
-        "image": "/images/projects/transit/screens/map-explore.jpg",
+        "image": "/images/projects/transit/v2/screens/map-explore.jpg",
         "title": "Map",
         "caption": "Photo pins and clusters instead of dots."
       },
       {
-        "image": "/images/projects/transit/screens/landmark.jpg",
+        "image": "/images/projects/transit/v2/screens/landmark.jpg",
         "title": "Landmark detail",
         "caption": "What it looks like and which routes stop there."
       },
       {
-        "image": "/images/projects/transit/screens/map-on-board.jpg",
-        "title": "Map on board",
-        "caption": "The next landmark pops up as a photo."
+        "image": "/images/projects/transit/v2/screens/where-now.jpg",
+        "title": "Where are you now?",
+        "caption": "No GPS? Pick the last landmark you passed."
       },
       {
-        "image": "/images/projects/transit/screens/change-buses.jpg",
+        "image": "/images/projects/transit/v2/screens/change-buses.jpg",
         "title": "Change buses",
         "caption": "Get off, walk, and what to look for next."
       },
       {
-        "image": "/images/projects/transit/screens/missed-stop.jpg",
+        "image": "/images/projects/transit/v2/screens/missed-stop.jpg",
         "title": "Missed your stop",
         "caption": "Two calm ways back, using a landmark."
       },
       {
-        "image": "/images/projects/transit/screens/report-landmark.jpg",
+        "image": "/images/projects/transit/v2/screens/report-landmark.jpg",
         "title": "Report a landmark",
         "caption": "Riders keep landmark photos accurate."
       },
       {
-        "image": "/images/projects/transit/screens/accessibility.jpg",
+        "image": "/images/projects/transit/v2/screens/accessibility.jpg",
         "title": "Accessibility",
         "caption": "Step-free routes, text size, read-aloud."
       }

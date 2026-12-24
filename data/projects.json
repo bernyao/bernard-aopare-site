@@ -562,8 +562,8 @@
     "client": "City transport pilot",
     "summary": "Helping first-time riders understand an informal bus network.",
     "media": "prototype",
-    "cover": "/images/projects/transit/cover.jpg",
-    "hero": "/images/projects/transit/hero-3up.jpg",
+    "cover": "/images/projects/transit/v2/cover.jpg",
+    "hero": "/images/projects/transit/v2/hero-3up.jpg",
     "heroStyle": "image",
     "showcase": "product",
     "noticed": "Regular riders navigated by landmarks, not stop names.",
@@ -584,9 +584,9 @@
     "found": "Riders described routes as sequences of landmarks, such as a market, a church, or a junction.",
     "changed": "Route search and signage were rebuilt around landmarks instead of stop codes.",
     "images": {
-      "a": "/images/projects/transit/routes.jpg",
-      "b": "/images/projects/transit/on-board.jpg",
-      "c": "/images/projects/transit/get-off.jpg"
+      "a": "/images/projects/transit/v2/routes.jpg",
+      "b": "/images/projects/transit/v2/on-board.jpg",
+      "c": "/images/projects/transit/v2/get-off.jpg"
     },
     "decisions": [
       {
