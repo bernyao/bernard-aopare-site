@@ -15,7 +15,8 @@
   const PAD = 'padding-top:clamp(64px,8vw,112px)';
   const head = (n, title, sub, light) => `<div class="stack" style="--gap:12px"><span class="mono"${light ? ' style="color:var(--inv-stone)"' : ''}>${n}</span><h2 class="h2">${title}</h2>${sub ? `<span class="muted" style="font-size:16px">${sub}</span>` : ''}</div>`;
   const kv = (items, style = '') => items.map((x) => `<div class="stack" style="--gap:6px;${style}"><dt class="mono-11">${esc(x.label)}</dt><dd class="body-16">${esc(x.text)}</dd></div>`).join('');
-  const toc = [['The challenge', 'cs-challenge'], ['What I noticed', 'cs-noticed'], ['Decisions', 'cs-decisions'], ['Testing and iteration', 'cs-refinement'], ['The final work', 'cs-final'], ['Outcome', 'cs-outcome'], ['Reflection', 'cs-reflection'], ['Credits', 'cs-credits']];
+  const toc = [['The challenge', 'cs-challenge'], ['What I noticed', 'cs-noticed'], ['Decisions', 'cs-decisions'], ['Testing and iteration', 'cs-refinement'], ['The final work', 'cs-final'], ['Outcome', 'cs-outcome'], ['Reflection', 'cs-reflection'], ...(c.moreScreens && c.moreScreens.length ? [['More screens', 'cs-screens']] : []), ['Credits', 'cs-credits']];
+  const hasScreens = !!(c.moreScreens && c.moreScreens.length);
 
   main.innerHTML = `
     <section class="wrap stack" style="--gap:24px;padding-top:clamp(40px,6vw,88px);padding-bottom:40px">
@@ -57,7 +58,11 @@
     <section id="cs-reflection" class="wrap grid" style="${PAD};--gap:32px 64px">${head('07', 'Reflection and next steps')}
       <dl>${c.reflection.map((q) => `<div class="stack rule-line" style="--gap:6px;padding:18px 0"><dt class="mono-11">${esc(q.label)}</dt><dd style="font-size:17px;line-height:1.55">${esc(q.text)}</dd></div>`).join('')}</dl></section>
 
-    <section id="cs-credits" class="wrap grid" style="${PAD};padding-bottom:clamp(64px,8vw,112px);--gap:32px 64px">${head('08', 'Credits')}
+    ${hasScreens ? `<section id="cs-screens" class="wrap stack" style="${PAD};--gap:32px">
+      <div class="grid" style="--gap:24px 64px">${head('08', 'More screens', 'The rest of the flow')}${c.moreScreensIntro ? `<p class="body-19">${esc(c.moreScreensIntro)}</p>` : ''}</div>
+      <div class="grid" style="--min:200px;--gap:28px 16px">${c.moreScreens.map((f) => `<figure style="gap:10px">${media(f.image, f.title, { ratio: '393/852', style: 'border-radius:22px;border:1px solid var(--line)' })}<figcaption class="stack" style="--gap:2px"><span style="font-size:15px;font-weight:500">${esc(f.title)}</span>${f.caption ? `<span class="muted" style="font-size:14px;line-height:1.45">${esc(f.caption)}</span>` : ''}</figcaption></figure>`).join('')}</div></section>` : ''}
+
+    <section id="cs-credits" class="wrap grid" style="${PAD};padding-bottom:clamp(64px,8vw,112px);--gap:32px 64px">${head(hasScreens ? '09' : '08', 'Credits')}
       <div class="stack" style="--gap:24px"><dl class="rule">${c.credits.map((x) => `<div class="row" style="padding:12px 0;border-bottom:1px solid var(--line)"><dt class="muted" style="font-size:15px">${esc(x.role)}</dt><dd style="font-size:15px">${esc(x.name)}</dd></div>`).join('')}</dl>
       <div style="display:flex;gap:10px;flex-wrap:wrap">${c.linkUrl ? `<a class="btn" href="${esc(c.linkUrl)}" target="_blank" rel="noopener">${esc(c.linkLabel)} ↗</a>` : ''}<a class="btn outline" href="/contact">Discuss a similar project</a></div></div></section>
 
