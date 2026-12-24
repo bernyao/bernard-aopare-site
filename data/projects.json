@@ -500,13 +500,13 @@
     "featured": false,
     "role": "Brand identity and art direction",
     "client": "Self-initiated concept",
-    "summary": "An identity for a handwoven textile and fashion studio in Accra: African brutalist and nude, set in the earth architecture of northern Ghana, built from the strip structure of the loom.",
+    "summary": "An identity for a handwoven textile and fashion studio, rooted in the strip-woven cloth and earth architecture of northern Ghana. African brutalist and nude, built from the structure of the loom.",
     "media": "identity system",
     "cover": "/images/projects/kente/cover.jpg",
     "hero": "/images/projects/kente/v2/hero.jpg",
     "heroStyle": "image",
     "showcase": "gallery",
-    "noticed": "Kente is woven in narrow strips and sewn edge to edge. That structure, not the famous patterns, was the part I could build a brand on without borrowing sacred motifs.",
+    "noticed": "Northern Ghana’s cloth, the kind sewn into smocks back home, is woven in narrow strips and joined edge to edge. That structure was something I could build a brand on without borrowing anyone’s patterns.",
     "facts": [
       {
         "label": "Brief",
@@ -537,7 +537,7 @@
         "wide": true
       },
       {
-        "src": "/images/projects/kente/logo.jpg",
+        "src": "/images/projects/kente/v2/logo.jpg",
         "caption": "Four strips, one thread: the mark is drawn on the loom’s own grid."
       },
       {
@@ -562,7 +562,7 @@
         "caption": "Flagship concept: mud-rendered walls, an old railway goods shed and cloth, with the wordmark pressed into the facade."
       },
       {
-        "src": "/images/projects/kente/packaging.jpg",
+        "src": "/images/projects/kente/v2/packaging.jpg",
         "caption": "Bag, box and tissue, hang tag, care label and business cards."
       },
       {
@@ -574,7 +574,7 @@
     "decisions": [
       {
         "title": "Structure, not pattern",
-        "text": "The identity uses the strip-and-weft construction of kente rather than its named motifs, which carry meaning that isn’t mine to reuse."
+        "text": "The identity uses the strip-and-weft construction of northern Ghanaian cloth rather than any named pattern, which carries meaning that isn’t mine to reuse."
       },
       {
         "title": "Let the cloth carry colour",
@@ -587,7 +587,7 @@
     ],
     "made": "A logo system with construction, colour and type, a campaign, craft and flagship art direction, packaging, and lookbook and social templates.",
     "outcome": "A self-initiated concept. Photography is AI-generated art direction, used to show how the identity lives with people, product and place.",
-    "reflection": "Next I’d shoot real fabric and weavers in Bonwire, and test the mark woven into an actual label at small size."
+    "reflection": "Next I’d photograph real cloth and weavers in northern Ghana, and test the mark woven into an actual label at small size."
   },
   {
     "slug": "transit",
