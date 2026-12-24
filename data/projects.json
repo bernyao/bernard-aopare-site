@@ -750,26 +750,26 @@
     "when": "2023",
     "featured": false,
     "role": "Portrait photography",
-    "client": "Various",
-    "summary": "Portraits of makers in the spaces where they work.",
+    "client": "Birthday portrait session",
+    "summary": "A birthday studio session: one dress, a cake, a few cupcakes, and a lot of personality.",
     "media": "portrait",
-    "cover": "",
-    "hero": "",
+    "cover": "/images/projects/portraits/cover.jpg",
+    "hero": "/images/projects/portraits/hero.jpg",
     "heroStyle": "image",
     "showcase": "photo",
-    "noticed": "People relax when they are photographed beside their tools.",
+    "noticed": "The props did the directing. Once the cupcakes came out, she stopped posing and started playing.",
     "facts": [
       {
         "label": "Series statement",
-        "text": "Portraits that let the workspace describe the person."
+        "text": "A birthday portrait session built around celebration, play and a little sugar."
       },
       {
         "label": "Context",
-        "text": "Ongoing series, shot on location with natural light."
+        "text": "Studio session against a dark grey backdrop."
       },
       {
         "label": "Credits",
-        "text": "Photography by Bernard Aopare."
+        "text": "Photography and editing by Bernard Aopare."
       }
     ],
     "images": {
@@ -779,47 +779,47 @@
     },
     "gallery": [
       {
-        "src": "",
-        "caption": "01 — Opening frame"
+        "src": "/images/projects/portraits/01.jpg",
+        "caption": "01"
       },
       {
-        "src": "",
-        "caption": "02 — Detail"
+        "src": "/images/projects/portraits/02.jpg",
+        "caption": "02"
       },
       {
-        "src": "",
-        "caption": "03 — Wide"
+        "src": "/images/projects/portraits/03.jpg",
+        "caption": "03"
       },
       {
-        "src": "",
-        "caption": "04 — Portrait"
+        "src": "/images/projects/portraits/04.jpg",
+        "caption": "04"
       },
       {
-        "src": "",
-        "caption": "05 — Close"
+        "src": "/images/projects/portraits/05.jpg",
+        "caption": "05"
       },
       {
-        "src": "",
-        "caption": "06 — Closing frame"
+        "src": "/images/projects/portraits/06.jpg",
+        "caption": "06 — Contact sheet"
       }
     ],
     "decisions": [
       {
-        "title": "Their space, their light",
-        "text": "No studio lighting; each portrait uses the workshop as found."
+        "title": "One backdrop, one look",
+        "text": "A dark grey backdrop and a single outfit keep every frame about her expression."
       },
       {
-        "title": "Tools in frame",
-        "text": "Every portrait includes something the person makes or uses."
+        "title": "Props as prompts",
+        "text": "The cake and cupcakes gave her something to do with her hands, which loosened up the session."
       },
       {
-        "title": "Unhurried sessions",
-        "text": "Shoots begin with conversation, not the camera."
+        "title": "Edit as a sequence",
+        "text": "The nine playful cupcake frames work best together, so they're shown as one contact-sheet grid."
       }
     ],
-    "made": "An ongoing portrait series shot on location with natural light.",
-    "outcome": "Used by several makers for press and their own websites.",
-    "reflection": "The quietest moments between frames were often the best ones."
+    "made": "A birthday portrait session: five final portraits and a nine-frame contact sheet.",
+    "outcome": "Delivered as an edited gallery.",
+    "reflection": "The in-between frames, mid-laugh and mid-bite, ended up being the favourites."
   },
   {
     "slug": "type-poster",
