@@ -72,21 +72,21 @@
         "reasoning": "It answers the question people were actually asking — “what’s about to happen?” — before the balance.",
         "tradeoff": "I considered a calendar view, but it hid amounts and added a tap for the most common task.",
         "evidence": "Sketch comparison: calendar vs. timeline",
-        "image": ""
+        "image": "/images/projects/ledger/decision-calendar-vs-timeline.jpg"
       },
       {
         "decision": "Replace the projection chart with “Left after bills”.",
         "reasoning": "One plain-language figure was understood immediately in testing.",
         "tradeoff": "We lost the at-a-glance trend; it moved to a secondary insights screen.",
         "evidence": "Before-and-after of the balance module",
-        "image": ""
+        "image": "/images/projects/ledger/decision-balance-module.jpg"
       },
       {
         "decision": "Move, pause, or cancel payments in place.",
         "reasoning": "Keeping actions on the timeline removed three screens from the most common fix.",
         "tradeoff": "More complex states per row; we limited actions to three to keep rows scannable.",
         "evidence": "Prototype frames of the in-row actions",
-        "image": ""
+        "image": "/images/projects/ledger/decision-in-row-actions.jpg"
       }
     ],
     "iterations": [
@@ -116,17 +116,17 @@
       {
         "title": "Home timeline",
         "caption": "The next seven days, grouped by day, with “Left after bills” at the top.",
-        "image": ""
+        "image": "/images/projects/ledger/after.jpg"
       },
       {
         "title": "Skip a payment",
         "caption": "An in-row action with a clear confirmation of what will happen.",
-        "image": ""
+        "image": "/images/projects/ledger/skip.jpg"
       },
       {
         "title": "Subscriptions",
         "caption": "All recurring payments in one place, sorted by next charge.",
-        "image": ""
+        "image": "/images/projects/ledger/subscriptions.jpg"
       }
     ],
     "result": "In the final testing round, participants found their next payment faster and described the app as calmer.",
@@ -171,9 +171,9 @@
     "linkLabel": "View prototype",
     "slug": "ledger",
     "project": "ledger",
-    "heroImage": "",
-    "beforeImage": "",
-    "afterImage": "",
+    "heroImage": "/images/projects/ledger/hero.jpg",
+    "beforeImage": "/images/projects/ledger/before.jpg",
+    "afterImage": "/images/projects/ledger/after.jpg",
     "linkUrl": ""
   },
   {

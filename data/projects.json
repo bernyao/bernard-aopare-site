@@ -9,8 +9,8 @@
     "client": "Ledger Finance",
     "summary": "A banking app that helps people anticipate upcoming payments.",
     "media": "app screens",
-    "cover": "",
-    "hero": "",
+    "cover": "/images/projects/ledger/cover.jpg",
+    "hero": "/images/projects/ledger/hero.jpg",
     "heroStyle": "image",
     "showcase": "product",
     "noticed": "People checked their balance several times a day but rarely knew what was about to leave their account.",
@@ -31,9 +31,9 @@
     "found": "In interviews, most participants could name their balance but not their next three payments.",
     "changed": "Upcoming payments moved above the balance on the home screen, grouped by day.",
     "images": {
-      "a": "",
-      "b": "",
-      "c": ""
+      "a": "/images/projects/ledger/subscriptions.jpg",
+      "b": "/images/projects/ledger/skip.jpg",
+      "c": "/images/projects/ledger/insights.jpg"
     },
     "decisions": [
       {
