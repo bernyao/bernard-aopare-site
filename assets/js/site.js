@@ -97,6 +97,32 @@ const BA = (() => {
     return update;
   }
 
+
+  /* Lightbox: click any image inside a <figure> in main to view it full size. Esc / arrows / click outside. */
+  (function lightbox() {
+    let box, imgEl, capEl, list = [], i = 0, lastFocus;
+    const targets = () => [...document.querySelectorAll('main figure .ph img')].filter((im) => im.naturalWidth && !im.closest('a'));
+    const show = () => { const im = list[i]; imgEl.src = im.currentSrc || im.src; imgEl.alt = im.alt; const fc = im.closest('figure').querySelector('figcaption'); capEl.textContent = fc ? ([...fc.children].length ? [...fc.children].map((x) => x.textContent.trim()).filter(Boolean).join(' — ') : fc.textContent.trim()) : im.alt; box.querySelector('.lb-count').textContent = list.length > 1 ? `${i + 1} / ${list.length}` : ''; };
+    const close = () => { box.hidden = true; document.documentElement.style.overflow = ''; lastFocus && lastFocus.focus(); };
+    const step = (d) => { i = (i + d + list.length) % list.length; show(); };
+    const build = () => {
+      box = document.createElement('div'); box.className = 'lb'; box.hidden = true; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Image viewer');
+      box.innerHTML = '<button class="lb-btn lb-close" aria-label="Close">×</button><button class="lb-btn lb-prev" aria-label="Previous image">←</button><figure class="lb-fig"><img alt=""><figcaption><span class="lb-cap"></span><span class="lb-count"></span></figcaption></figure><button class="lb-btn lb-next" aria-label="Next image">→</button>';
+      document.body.appendChild(box); imgEl = box.querySelector('img'); capEl = box.querySelector('.lb-cap');
+      box.addEventListener('click', (e) => { if (e.target === box || e.target.classList.contains('lb-fig')) close(); });
+      box.querySelector('.lb-close').onclick = close; box.querySelector('.lb-prev').onclick = () => step(-1); box.querySelector('.lb-next').onclick = () => step(1);
+      document.addEventListener('keydown', (e) => { if (box.hidden) return; if (e.key === 'Escape') close(); if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+    };
+    document.addEventListener('click', (e) => {
+      const im = e.target.closest('main figure .ph'); if (!im) return; const img = im.querySelector('img'); if (!img || img.closest('a') || !img.naturalWidth) return;
+      if (!box) build(); list = targets(); i = Math.max(0, list.indexOf(img)); lastFocus = document.activeElement;
+      box.querySelector('.lb-prev').hidden = box.querySelector('.lb-next').hidden = list.length < 2;
+      show(); box.hidden = false; document.documentElement.style.overflow = 'hidden'; box.querySelector('.lb-close').focus();
+    });
+    document.addEventListener('keydown', (e) => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('main figure .ph[tabindex]')) { e.preventDefault(); e.target.click(); } });
+    new MutationObserver(() => document.querySelectorAll('main figure .ph:not([tabindex])').forEach((ph) => { if (ph.querySelector('img') && !ph.closest('a')) { ph.tabIndex = 0; ph.setAttribute('role', 'button'); ph.setAttribute('aria-label', 'View image full size'); } })).observe(document.documentElement, { childList: true, subtree: true });
+  })();
+
   const json = (path) => fetch(path).then((r) => r.json());
   /* /work/ledger  →  "ledger"  (also works as project.html?slug=ledger) */
   const slugFrom = (prefix) => new URLSearchParams(location.search).get('slug') || decodeURIComponent(location.pathname.replace(new RegExp(`^/${prefix}/`), '').replace(/\/$/, '').replace(/\.html$/, ''));
