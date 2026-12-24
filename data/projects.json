@@ -285,7 +285,7 @@
     "summary": "A collection of graduation portrait sessions from 2026, each shaped around a different graduate.",
     "media": "portrait",
     "cover": "/images/projects/grad-portraits/cover.jpg",
-    "hero": "/images/projects/grad-portraits/cover.jpg",
+    "hero": "/images/projects/grad-portraits/hero.jpg",
     "heroStyle": "image",
     "showcase": "photo",
     "noticed": "Every grad shoot celebrates the same milestone, but no two graduates want to remember it the same way.",
@@ -348,10 +348,6 @@
       {
         "src": "/images/projects/grad-portraits/10.jpg",
         "caption": "10"
-      },
-      {
-        "src": "/images/projects/grad-portraits/11.jpg",
-        "caption": "11"
       }
     ],
     "decisions": [
