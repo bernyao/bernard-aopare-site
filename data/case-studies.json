@@ -380,6 +380,44 @@
         "title": "Accessibility",
         "caption": "Step-free routes, text size, read-aloud."
       }
-    ]
+    ],
+    "designSystem": {
+      "subtitle": "Waymark, built from scratch",
+      "intro": "I designed Waymark, a small design system made for this product rather than borrowed from a UI kit. It has semantic color tokens with light and dark modes, an Atkinson Hyperlegible type scale with a 12pt minimum, a custom set of 44 icons on a 24px grid, and 17 components with 95 variants. Every screen in this case study is built from it.",
+      "items": [
+        {
+          "image": "/images/projects/transit/v2/ds/overview.jpg",
+          "title": "Waymark at a glance",
+          "caption": "Principles, scale and the components that carry the landmark-first idea.",
+          "wide": true
+        },
+        {
+          "image": "/images/projects/transit/v2/ds/tokens.jpg",
+          "title": "Tokens",
+          "caption": "Semantic color in two modes, a type scale, radius and 4pt spacing."
+        },
+        {
+          "image": "/images/projects/transit/v2/ds/icons.jpg",
+          "title": "Iconography",
+          "caption": "44 icons drawn on one keyline: transit and landmarks first, UI after."
+        },
+        {
+          "image": "/images/projects/transit/v2/ds/components.jpg",
+          "title": "Components and states",
+          "caption": "Buttons, fields, rows, controls, markers, tooltips, legs and the tab bar."
+        },
+        {
+          "image": "/images/projects/transit/v2/ds/anatomy.jpg",
+          "title": "Anatomy: the photo tooltip",
+          "caption": "The signature component, and why route badges never rely on color."
+        },
+        {
+          "image": "/images/projects/transit/v2/ds/light-dark.jpg",
+          "title": "Light and dark",
+          "caption": "One set of components, one variable mode switch.",
+          "wide": true
+        }
+      ]
+    }
   }
 ]
