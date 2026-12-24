@@ -502,7 +502,7 @@
     "client": "Self-initiated concept",
     "summary": "An identity for a handwoven textile and fashion studio, rooted in the strip-woven cloth and earth architecture of northern Ghana. African brutalist and nude, built from the structure of the loom.",
     "media": "identity system",
-    "cover": "/images/projects/kente/cover.jpg",
+    "cover": "/images/projects/kente/v2/cover.jpg",
     "hero": "/images/projects/kente/v2/hero.jpg",
     "heroStyle": "image",
     "showcase": "gallery",
@@ -532,7 +532,7 @@
     },
     "gallery": [
       {
-        "src": "/images/projects/kente/cover.jpg",
+        "src": "/images/projects/kente/v2/cover.jpg",
         "caption": "Kente & Co. Woven in strips. Built to last.",
         "wide": true
       },
