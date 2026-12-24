@@ -608,6 +608,109 @@
     "caseStudy": "transit"
   },
   {
+    "slug": "wayfinder",
+    "title": "Wayfinder",
+    "discipline": "Graphic design",
+    "when": "2026",
+    "featured": false,
+    "role": "Brand identity and graphic design",
+    "client": "Self-initiated concept",
+    "summary": "A brand identity for a landmark-first transit app, built from a W drawn as one continuous route and the app’s own icon set.",
+    "media": "identity system",
+    "cover": "/images/projects/wayfinder/cover.jpg",
+    "hero": "/images/projects/wayfinder/hero.jpg",
+    "heroStyle": "image",
+    "showcase": "gallery",
+    "noticed": "The icons I drew for the Transit app were already doing brand work: riders remembered the Needle pictogram, not the stop name.",
+    "facts": [
+      {
+        "label": "Brief",
+        "text": "Give the Transit wayfinding app an identity that works on a phone, a stop flag and the side of a bus."
+      },
+      {
+        "label": "Concept",
+        "text": "A W drawn as one unbroken route with three stops: board, change, arrive."
+      },
+      {
+        "label": "Typography",
+        "text": "Lexend for display, Atkinson Hyperlegible Next for stop names and signage."
+      },
+      {
+        "label": "Visual system",
+        "text": "Forest and amber, 44 pictograms from the app, and a continuous route pattern."
+      }
+    ],
+    "images": {
+      "a": "",
+      "b": "",
+      "c": ""
+    },
+    "gallery": [
+      {
+        "src": "/images/projects/wayfinder/cover.jpg",
+        "caption": "Wayfinder. Find it by what you see.",
+        "wide": true
+      },
+      {
+        "src": "/images/projects/wayfinder/logo.jpg",
+        "caption": "The mark: a W drawn as one continuous route, with a stop at each turn."
+      },
+      {
+        "src": "/images/projects/wayfinder/logo-variants.jpg",
+        "caption": "Lockups, reversed and amber versions, app icon and a small-size cut."
+      },
+      {
+        "src": "/images/projects/wayfinder/color-type.jpg",
+        "caption": "Forest carries the brand; amber is saved for the moment you act."
+      },
+      {
+        "src": "/images/projects/wayfinder/pictograms.jpg",
+        "caption": "The app’s icons, scaled up unchanged into street pictograms."
+      },
+      {
+        "src": "/images/projects/wayfinder/posters.jpg",
+        "caption": "Campaign: one poster per landmark, teaching what to look for.",
+        "wide": true
+      },
+      {
+        "src": "/images/projects/wayfinder/pattern.jpg",
+        "caption": "The route pattern for vehicles, passes and backgrounds."
+      },
+      {
+        "src": "/images/projects/wayfinder/signage.jpg",
+        "caption": "Stop flag, bus shelter and bus livery."
+      },
+      {
+        "src": "/images/projects/wayfinder/merch.jpg",
+        "caption": "Transit pass, tote, stickers, enamel pins and business cards.",
+        "wide": true
+      }
+    ],
+    "related": {
+      "title": "See the product it belongs to.",
+      "text": "The Transit wayfinding app, its screens and the Waymark design system.",
+      "url": "/case/transit",
+      "label": "View the app case study"
+    },
+    "decisions": [
+      {
+        "title": "Draw the W as a route",
+        "text": "One stroke that never lifts says ‘one journey’ without a map, and the three rings map to the app’s board, change and arrive steps."
+      },
+      {
+        "title": "Reuse the app’s icons",
+        "text": "Pictograms on posters and stop flags are the exact icons in the app, so riders learn one visual language everywhere."
+      },
+      {
+        "title": "Ration the amber",
+        "text": "Amber only appears where a rider must act, which keeps it urgent on signs, in the app and in the campaign."
+      }
+    ],
+    "made": "A logo system with construction and usage rules, colour and type, a pictogram set, a route pattern, a three-poster campaign, stop and vehicle signage, and merch.",
+    "outcome": "A self-initiated concept that extends the Transit wayfinding case study from screens into a full brand.",
+    "reflection": "Next I’d test the pictograms at real viewing distances on a printed stop flag, and check the amber against Seattle’s grey winter light."
+  },
+  {
     "slug": "portraits",
     "title": "Studio portraits",
     "discipline": "Photography",

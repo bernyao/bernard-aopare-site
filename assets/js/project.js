@@ -82,6 +82,14 @@
         ${fig(`<div style="aspect-ratio:1;background:#fff;border:1px solid var(--line);display:flex;align-items:flex-end;justify-content:center;gap:24px;padding:14%"><img src="${esc(img('a'))}" alt="" style="width:44%"><img src="${esc(img('a'))}" alt="" style="width:24%"><img src="${esc(img('a'))}" alt="" style="width:12%"></div>`, 'Sizes — the bag still reads as a bag when it gets small.')}
       </div>
       ${cta('See the complete system.', 'Logo versions, colour, type, voice, and mockups from tote bags to LED signs.', p.link.url, p.link.label)}</div>`);
+  } else if (p.showcase === 'gallery') {
+    const g = p.gallery || [];
+    const gf = (it) => fig(media(it.src, it.caption, { ratio: it.ratio || '4/3', alt: `${p.title} — ${it.caption}` }), esc(it.caption));
+    const rows = []; let pair = [];
+    g.forEach((it) => { if (it.wide) { if (pair.length) { rows.push(`<div class="grid" style="--min:420px;--gap:12px">${pair.map(gf).join('')}</div>`); pair = []; } rows.push(gf(it)); } else { pair.push(it); if (pair.length === 2) { rows.push(`<div class="grid" style="--min:420px;--gap:12px">${pair.map(gf).join('')}</div>`); pair = []; } } });
+    if (pair.length) rows.push(`<div class="grid" style="--min:420px;--gap:12px">${pair.map(gf).join('')}</div>`);
+    show = sec(`<div class="stack" style="--gap:12px">${rows.join('')}
+      ${p.related ? `<div class="cta-row"><div class="stack" style="--gap:6px"><span class="t">${esc(p.related.title)}</span><span class="s">${esc(p.related.text)}</span></div><a class="btn" href="${esc(p.related.url)}">${esc(p.related.label)} →</a></div>` : ''}</div>`);
   }
 
   main.innerHTML = `
