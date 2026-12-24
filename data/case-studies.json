@@ -13,7 +13,7 @@
       },
       {
         "label": "Team",
-        "text": "Product manager, two engineers, content designer"
+        "text": "Solo project"
       },
       {
         "label": "Timeline",
@@ -154,18 +154,6 @@
       {
         "role": "Product design",
         "name": "Bernard Aopare"
-      },
-      {
-        "role": "Product management",
-        "name": "Collaborator name"
-      },
-      {
-        "role": "Engineering",
-        "name": "Collaborator names"
-      },
-      {
-        "role": "Content design",
-        "name": "Collaborator name"
       }
     ],
     "linkLabel": "View prototype",
